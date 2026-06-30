@@ -50,3 +50,6 @@ Car labeled A: x ~ Binomial(2, 0.5).
 Car labeled A: x ~ Poisson(1).  
 A race lasts 1000 time steps. There is a pit stop for tyres repair.  
 A lap represents 50 units of distance. Who will be the winner of the race ?  
+
+## Gif:
+<img width="705" height="368" alt="drag_racing" src="https://github.com/user-attachments/assets/b01d7dc4-6451-4c82-90e2-e3220e549005" />
