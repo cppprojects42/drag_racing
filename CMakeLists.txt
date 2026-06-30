@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+project(drag_racing_exec LANGUAGES CXX)
+add_executable(${PROJECT_NAME})
+target_sources(${PROJECT_NAME} PRIVATE src/racing.cpp src/tools.cpp src/main.cpp)
+target_compile_features(${PROJECT_NAME} PRIVATE cxx_std_20)
